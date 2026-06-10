@@ -19,6 +19,8 @@ The bot reads the following environment variables (required):
 - `STAFF_ROLE_ID` — role ID used for staff checks
 - `PORT` — (optional) port for the health endpoint (default 3000)
 
+Use `.env.example` as a template for local environment variables. Do not commit a real `.env` file.
+
 ## Deploy to Render
 
 1. Create a new **Web Service** on Render.
