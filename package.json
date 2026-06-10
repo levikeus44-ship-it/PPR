@@ -1,0 +1,12 @@
+{
+  "name": "discord-shop-bot",
+  "version": "1.0.0",
+  "description": "Complete Discord shop bot with legit check, tickets, giveaways and more",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  }
+}

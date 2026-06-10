@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: discord-shop-bot
+    env: node
+    branch: main
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        value: "" # set this in Render dashboard or use Render Secrets
+      - key: CLIENT_ID
+        value: ""
+      - key: GUILD_ID
+        value: ""
+      - key: STAFF_ROLE_ID
+        value: ""
